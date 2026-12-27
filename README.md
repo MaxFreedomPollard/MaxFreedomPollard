@@ -16,7 +16,7 @@
   <!-- KAGGLE-LIVE-STRIPE:END -->
 </div>
 
-I build tools for AI agents and contribute across open source, with 300+ changes merged into 145+ repositories in Python, Rust, Go, TypeScript, C/C++, and Java for organizations like [Nous Research](https://github.com/NousResearch), [NVIDIA](https://github.com/NVIDIA), [Sakana AI](https://github.com/SakanaAI), [Qwen](https://github.com/QwenLM), [Tencent](https://github.com/Tencent), [Hugging Face](https://github.com/huggingface), [Apache](https://github.com/apache), and [Mozilla](https://github.com/mozilla). Most of my focus is on agent memory, evaluation, and self-evolution, including ongoing work on [Hermes Agent](https://github.com/NousResearch/hermes-agent) alongside [Hermes Agent Self-Evolution](https://github.com/NousResearch/hermes-agent-self-evolution), [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator), [Molt](https://github.com/NVIDIA-NeMo/labs-molt), [ShinkaEvolve](https://github.com/SakanaAI/ShinkaEvolve), [autocontext](https://github.com/greyhaven-ai/autocontext), and [headlong](https://github.com/laude-institute/headlong).
+I build tools for AI agents and contribute across open source, with 310+ changes merged into 145+ repositories in Python, Rust, Go, TypeScript, C/C++, and Java for organizations like [Nous Research](https://github.com/NousResearch), [NVIDIA](https://github.com/NVIDIA), [Sakana AI](https://github.com/SakanaAI), [Qwen](https://github.com/QwenLM), [Tencent](https://github.com/Tencent), [Hugging Face](https://github.com/huggingface), [Apache](https://github.com/apache), and [Mozilla](https://github.com/mozilla). Most of my focus is on agent memory, evaluation, and self-evolution, including ongoing work on [Hermes Agent](https://github.com/NousResearch/hermes-agent) alongside [Hermes Agent Self-Evolution](https://github.com/NousResearch/hermes-agent-self-evolution), [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator), [Molt](https://github.com/NVIDIA-NeMo/labs-molt), [ShinkaEvolve](https://github.com/SakanaAI/ShinkaEvolve), [autocontext](https://github.com/greyhaven-ai/autocontext), and [headlong](https://github.com/laude-institute/headlong).
 
 ## Free and open-source software
 
@@ -70,7 +70,7 @@ Thirty-five coding-agent benchmark challenges authored for Datacurve's ShipD pla
 
 ### [NousResearch](https://github.com/NousResearch)
 
-- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)**: credited as a contributor in the [v2026.6.19](https://github.com/NousResearch/hermes-agent/releases/tag/v2026.6.19), [v2026.7.1](https://github.com/NousResearch/hermes-agent/releases/tag/v2026.7.1), [v2026.8.3](https://github.com/NousResearch/hermes-agent/releases/tag/v2026.8.3), [v2026.9.11](https://github.com/NousResearch/hermes-agent/releases/tag/v2026.9.11) and [v0.22.0](https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.0) release notes
+- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)**: credited as a contributor in the [v2026.6.19](https://github.com/NousResearch/hermes-agent/releases/tag/v2026.6.19), [v2026.7.1](https://github.com/NousResearch/hermes-agent/releases/tag/v2026.7.1), [v2026.8.3](https://github.com/NousResearch/hermes-agent/releases/tag/v2026.8.3), [v2026.9.11](https://github.com/NousResearch/hermes-agent/releases/tag/v2026.9.11), [v0.22.0](https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.0) and [v1.0.0](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0) release notes
   - [fix(models): muse-spark 1.2/1.3 are on the Nous Portal, stop hiding them from the Nous picker](https://github.com/NousResearch/hermes-agent/pull/109827)
   - [fix(tui): close agents orphaned during session build](https://github.com/NousResearch/hermes-agent/commit/bd5257d263c0f06a2bb499629e89fe3cfe2328a8)
   - [fix(tui): make the launch cwd win over an inherited HERMES_CWD](https://github.com/NousResearch/hermes-agent/commit/6a499df86c47e23657f61da0f8e182ec079de2ae)
@@ -91,8 +91,12 @@ Thirty-five coding-agent benchmark challenges authored for Datacurve's ShipD pla
   - [test: restore four silently shadowed definitions and guard against more](https://github.com/NousResearch/hermes-agent/pull/75272)
   - [fix(gemini): collapse array-typed tool schemas instead of crashing translation](https://github.com/NousResearch/hermes-agent/commit/6a04ea67c0e75ef1218bf4ceaac071c2f16a0701)
   - [fix(cli): the ignore-user-config delegation default is 250 iterations, not 45](https://github.com/NousResearch/hermes-agent/commit/6b93835b70097acd8e1f676873d19c0d54a0916e)
+  - [feat(plugin-catalog): update compartment to 4.17.0](https://github.com/NousResearch/hermes-agent/pull/162205)
 - **[NousResearch/hermes-agent-self-evolution](https://github.com/NousResearch/hermes-agent-self-evolution)**
   - [fix(config): honor explicit --hermes-repo and make config construction non-fatal](https://github.com/NousResearch/hermes-agent-self-evolution/pull/122)
+  - [fix(datasets): mine Hermes state.db, leak-free splits, robust LLM JSON](https://github.com/NousResearch/hermes-agent-self-evolution/commit/1cdd34035e3e4929419868f55d27b00448b4e3b4)
+  - [feat(verification): sealed, paper-disjoint arXiv verifier with frozen arms and replay](https://github.com/NousResearch/hermes-agent-self-evolution/commit/3949c84082a094b412ac0ffdd96d341f8c3bae9a)
+  - [feat(targets): evolve tool descriptions and prompt sections behind a fail-closed gate](https://github.com/NousResearch/hermes-agent-self-evolution/commit/353fa7e8d0fc44a913d98d92dc8a175e41139ef6)
 - **[NousResearch/hermes-example-plugins](https://github.com/NousResearch/hermes-example-plugins)**
   - [docs(plugin-llm-async-example): correct the concurrency description and usage example](https://github.com/NousResearch/hermes-example-plugins/commit/c6d95aa2f5a90adaca9c392f68e5054a0efeab11)
 - **[NousResearch/hermes-plugin-blender](https://github.com/NousResearch/hermes-plugin-blender)**
@@ -121,6 +125,8 @@ Thirty-five coding-agent benchmark challenges authored for Datacurve's ShipD pla
   - [Make File.is_installed binary-safe](https://github.com/NVIDIA/cloudai/pull/1044)
 - **[NVIDIA/cluster-readiness-engine](https://github.com/NVIDIA/cluster-readiness-engine)**
   - [test: exercise release ref guards and follow attest wrappers](https://github.com/NVIDIA/cluster-readiness-engine/pull/359)
+- **[NVIDIA/cudf-spark-tools](https://github.com/NVIDIA/cudf-spark-tools)**
+  - [Exclude unsampled stages from the combined accumulator minimum](https://github.com/NVIDIA/cudf-spark-tools/pull/2170)
 - **[NVIDIA/cuopt-examples](https://github.com/NVIDIA/cuopt-examples)**
   - [Fix EARLI notebook links in the README](https://github.com/NVIDIA/cuopt-examples/pull/174)
   - [Fix the infeasible shift cap in the workforce MILP notebook](https://github.com/NVIDIA/cuopt-examples/pull/188)
@@ -132,6 +138,7 @@ Thirty-five coding-agent benchmark challenges authored for Datacurve's ShipD pla
   - [fix(setup): install the documented config/requirements.yml](https://github.com/NVIDIA/deepops/pull/1435)
 - **[NVIDIA/go-nvml](https://github.com/NVIDIA/go-nvml)**
   - [Trim sample and topology results to the returned count](https://github.com/NVIDIA/go-nvml/pull/212)
+  - [device: return the process samples from GetProcessesUtilizationInfo](https://github.com/NVIDIA/go-nvml/pull/218)
 - **[NVIDIA/makani](https://github.com/NVIDIA/makani)**
   - [Read channel names from the "channel" dataset in h5_convert.py](https://github.com/NVIDIA/makani/pull/183)
   - [Count each sample once in the ACC, SSR and spread of masked data](https://github.com/NVIDIA/makani/pull/202)
@@ -192,6 +199,7 @@ Thirty-five coding-agent benchmark challenges authored for Datacurve's ShipD pla
 
 - **[apache/answer](https://github.com/apache/answer)**
   - [fix: comment url swaps title and answer id](https://github.com/apache/answer/pull/1603)
+  - [fix(ui): match hyphens and dots in mentions](https://github.com/apache/answer/pull/1655)
 - **[apache/datafusion](https://github.com/apache/datafusion)**
   - [fix: apply regexp_instr subexpr to the N-th match, not the first](https://github.com/apache/datafusion/pull/24991)
 - **[apache/datasketches-java](https://github.com/apache/datasketches-java)**
@@ -210,6 +218,7 @@ Thirty-five coding-agent benchmark challenges authored for Datacurve's ShipD pla
   - [fix(sign): Defaulted amoBaseUrl when signing from the Node API](https://github.com/mozilla/web-ext/pull/3833)
   - [fix: Fixed files not being ignored when sourceDir contains glob characters](https://github.com/mozilla/web-ext/pull/3835)
   - [fix(chromium): Fixed silent reload failures on Chrome 125 and earlier](https://github.com/mozilla/web-ext/pull/3836)
+  - [fix: Fixed --watch-file being ignored for hidden files](https://github.com/mozilla/web-ext/pull/3837)
 
 ### [QwenLM/Qwen-MM-Plugins](https://github.com/QwenLM/Qwen-MM-Plugins)
 
@@ -316,6 +325,12 @@ Thirty-five coding-agent benchmark challenges authored for Datacurve's ShipD pla
 - [fix(parser): parse `/` after an `await` identifier as division](https://github.com/meriyah/meriyah/pull/659)
 - [fix(parser): don't extend `yield` with member access, calls or binary operators](https://github.com/meriyah/meriyah/pull/669)
 
+### [nominal-io/instro](https://github.com/nominal-io/instro)
+
+- [fix(eload): cache mode only after the driver confirms set_mode](https://github.com/nominal-io/instro/pull/485)
+- [fix(dmm): release the driver and reset apply state when close() fails](https://github.com/nominal-io/instro/pull/534)
+- [fix(publishers): keep QueuedPublisher draining after a publish error](https://github.com/nominal-io/instro/pull/731)
+
 ### [open-circle/valibot](https://github.com/open-circle/valibot)
 
 - [fix(cache): clone cached issues to stop issue paths from accumulating](https://github.com/open-circle/valibot/pull/1620)
@@ -364,6 +379,12 @@ Thirty-five coding-agent benchmark challenges authored for Datacurve's ShipD pla
 - [fix: discard wrong-family IP instead of returning it from getIPOnline](https://github.com/TimothyYe/godns/pull/319)
 - [fix: keep Cloudflare record comment and tags when updating the IP](https://github.com/TimothyYe/godns/pull/324)
 
+### [wshobson/agents](https://github.com/wshobson/agents)
+
+- [fix(adapters): quote YAML scalars in OpenCode and Copilot frontmatter](https://github.com/wshobson/agents/pull/700)
+- [fix(plugin-eval): count each fenced code block once, not once per fence](https://github.com/wshobson/agents/pull/710)
+- [fix(codex): ship skill scripts, assets and other support files](https://github.com/wshobson/agents/pull/822)
+
 ### [agavra/tuicr](https://github.com/agavra/tuicr)
 
 - [fix(input): type AltGr characters in the command, search and filter prompts](https://github.com/agavra/tuicr/pull/694)
@@ -373,6 +394,11 @@ Thirty-five coding-agent benchmark challenges authored for Datacurve's ShipD pla
 
 - [fix(wiki): drop a leading BOM on a page with no frontmatter](https://github.com/akitaonrails/ai-memory/pull/663)
 - [fix(importer): keep subtitle cues that follow two blank lines](https://github.com/akitaonrails/ai-memory/pull/1627)
+
+### [boa-dev/boa](https://github.com/boa-dev/boa)
+
+- [fix(string): reject signed Infinity and non-decimal literals in StringToNumber](https://github.com/boa-dev/boa/pull/5509)
+- [fix(engine): don't skip Set elements when `has` mutates the receiver](https://github.com/boa-dev/boa/pull/5605)
 
 ### [carvel-dev/ytt](https://github.com/carvel-dev/ytt)
 
@@ -494,6 +520,11 @@ Thirty-five coding-agent benchmark challenges authored for Datacurve's ShipD pla
 - [Fix Wickersmith's Tools creating untapped Scarecrow tokens](https://github.com/magefree/mage/pull/16115)
 - [[SOI] Fix Sage of Ancient Lore's back face dying as a 0/0 on transform](https://github.com/magefree/mage/pull/16587)
 
+### [maplibre/maplibre-tile-spec](https://github.com/maplibre/maplibre-tile-spec)
+
+- [fix(ts): keep byte RLE within the lengths its headers can express](https://github.com/maplibre/maplibre-tile-spec/pull/1653)
+- [fix(cpp): encode vertex streams the way their headers describe them](https://github.com/maplibre/maplibre-tile-spec/pull/1990)
+
 ### [modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk)
 
 - [auth: strip a terminating slash from the issuer before building metadata URLs](https://github.com/modelcontextprotocol/go-sdk/pull/1245)
@@ -503,11 +534,6 @@ Thirty-five coding-agent benchmark challenges authored for Datacurve's ShipD pla
 
 - [fix(oxvg_optimiser): keep ellipses selected by a stylesheet in convertShapeToPath](https://github.com/noahbald/oxvg/pull/277)
 - [fix(oxvg_optimiser): keep defaults used by attribute selectors in removeUnknownsAndDefaults](https://github.com/noahbald/oxvg/pull/326)
-
-### [nominal-io/instro](https://github.com/nominal-io/instro)
-
-- [fix(eload): cache mode only after the driver confirms set_mode](https://github.com/nominal-io/instro/pull/485)
-- [fix(dmm): release the driver and reset apply state when close() fails](https://github.com/nominal-io/instro/pull/534)
 
 ### [odygrd/quill](https://github.com/odygrd/quill)
 
@@ -606,11 +632,6 @@ Thirty-five coding-agent benchmark challenges authored for Datacurve's ShipD pla
 - [Fix `q` weights in `Accept` header parsing](https://github.com/wemake-services/django-modern-rest/pull/1407)
 - [Strip optional whitespace when splitting headers on `,`](https://github.com/wemake-services/django-modern-rest/pull/1526)
 
-### [wshobson/agents](https://github.com/wshobson/agents)
-
-- [fix(adapters): quote YAML scalars in OpenCode and Copilot frontmatter](https://github.com/wshobson/agents/pull/700)
-- [fix(plugin-eval): count each fenced code block once, not once per fence](https://github.com/wshobson/agents/pull/710)
-
 ### [yoanbernabeu/grepai](https://github.com/yoanbernabeu/grepai)
 
 - [fix(search): break score ties deterministically so ranking is reproducible](https://github.com/yoanbernabeu/grepai/pull/303)
@@ -633,10 +654,6 @@ Thirty-five coding-agent benchmark challenges authored for Datacurve's ShipD pla
 ### [bitshifter/glam-rs](https://github.com/bitshifter/glam-rs)
 
 - [fix(vec): round half-way cases away from zero in the SIMD backends](https://github.com/bitshifter/glam-rs/pull/831)
-
-### [boa-dev/boa](https://github.com/boa-dev/boa)
-
-- [fix(string): reject signed Infinity and non-decimal literals in StringToNumber](https://github.com/boa-dev/boa/pull/5509)
 
 ### [chakra-ui/chakra-ui](https://github.com/chakra-ui/chakra-ui)
 
@@ -674,6 +691,10 @@ Thirty-five coding-agent benchmark challenges authored for Datacurve's ShipD pla
 
 - [fix(util): return an error when a crit section panics](https://github.com/inngest/inngest/pull/4834)
 
+### [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)
+
+- [fix(download): classify relative media URLs instead of throwing](https://github.com/jackwener/OpenCLI/pull/2475)
+
 ### [joncampbell123/dosbox-x](https://github.com/joncampbell123/dosbox-x)
 
 - [drive_virtual: fix CHDIR succeeding on a file on drive Z:](https://github.com/joncampbell123/dosbox-x/pull/6533)
@@ -685,10 +706,6 @@ Thirty-five coding-agent benchmark challenges authored for Datacurve's ShipD pla
 ### [leookun/cursor-byok](https://github.com/leookun/cursor-byok)
 
 - [fix(search): stop a repeated URL from faking cross-engine agreement](https://github.com/leookun/cursor-byok/pull/431)
-
-### [maplibre/maplibre-tile-spec](https://github.com/maplibre/maplibre-tile-spec)
-
-- [fix(ts): keep byte RLE within the lengths its headers can express](https://github.com/maplibre/maplibre-tile-spec/pull/1653)
 
 ### [marin-community/marin](https://github.com/marin-community/marin)
 
