@@ -59,6 +59,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore(live-data): refresh Kaggle live rankings"
           git push origin HEAD:live-data
+          for f in kaggle-v2-left-dark.svg kaggle-v2-left-light.svg kaggle-v2-ieee-p1-dark.svg kaggle-v2-ieee-p1-light.svg kaggle-v2-rogii-p2-dark.svg kaggle-v2-rogii-p2-light.svg kaggle-v2-neurips-p3-dark.svg kaggle-v2-neurips-p3-light.svg kaggle-v2-quantum-p4-dark.svg kaggle-v2-quantum-p4-light.svg; do
+            curl -sS "https://purge.jsdelivr.net/gh/MaxFreedomPollard/MaxFreedomPollard@live-data/$f" >/dev/null || true
+          done
 
       - name: Commit and push README.md if competition order changed
         run: |

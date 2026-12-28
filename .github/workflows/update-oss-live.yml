@@ -59,3 +59,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore(live-data): refresh contributed repository metrics"
           git push origin HEAD:live-data
+          for f in oss-dark.svg oss-light.svg; do
+            curl -sS "https://purge.jsdelivr.net/gh/MaxFreedomPollard/MaxFreedomPollard@live-data/$f" >/dev/null || true
+          done

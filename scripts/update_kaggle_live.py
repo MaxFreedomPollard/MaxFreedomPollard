@@ -23,7 +23,7 @@ KAGGLE_BASE = "https://www.kaggle.com"
 KAGGLE_RPC = f"{KAGGLE_BASE}/api/i"
 KAGGLE_PROFILE_URL = f"{KAGGLE_BASE}/maxfpollard"
 LIVE_DATA_RAW_BASE = (
-    "https://raw.githubusercontent.com/MaxFreedomPollard/MaxFreedomPollard/live-data"
+    "https://cdn.jsdelivr.net/gh/MaxFreedomPollard/MaxFreedomPollard@live-data"
 )
 
 SLICE_PREFIX = "kaggle-v2"
