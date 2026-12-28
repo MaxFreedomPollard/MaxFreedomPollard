@@ -8,6 +8,7 @@ on:
       - main
     paths:
       - "README.md"
+      - "CONTRIBUTIONS.md"
       - "scripts/svg_stripes.py"
       - "scripts/update_oss_live.py"
       - ".github/workflows/update-oss-live.yml"

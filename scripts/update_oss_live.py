@@ -138,24 +138,28 @@ def _fetch_merged_prs(token: str) -> tuple[set[str], set[tuple[str, str]]]:
 
 
 def _parse_readme_contributions(readme_path: Path) -> tuple[set[str], set[tuple[str, str]]]:
-    if not readme_path.exists():
-        return set(), set()
-    text = readme_path.read_text(encoding="utf-8")
-    if "## Merged contributions" in text:
-        text = text.split("## Merged contributions", 1)[1]
-        for stop in ("\n## ",):
-            if stop in text:
-                text = text.split(stop, 1)[0]
     repos: set[str] = set()
     changes: set[tuple[str, str]] = set()
     pattern = re.compile(
         r"https://github\.com/([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)/(pull|commit)/([A-Za-z0-9]+)"
     )
-    for repo, kind, ref in pattern.findall(text):
-        if _is_counted_external_repo(repo):
-            repos.add(repo)
-            key = f"pr#{ref}" if kind == "pull" else f"commit@{ref[:12]}"
-            changes.add((repo.lower(), key))
+    sources = [readme_path]
+    contrib_path = readme_path.parent / "CONTRIBUTIONS.md"
+    if contrib_path.exists():
+        sources.append(contrib_path)
+    for src_path in sources:
+        if not src_path.exists():
+            continue
+        text = src_path.read_text(encoding="utf-8")
+        if src_path == readme_path and "## Merged contributions" in text:
+            text = text.split("## Merged contributions", 1)[1]
+            if "\n## " in text:
+                text = text.split("\n## ", 1)[0]
+        for repo, kind, ref in pattern.findall(text):
+            if _is_counted_external_repo(repo):
+                repos.add(repo)
+                key = f"pr#{ref}" if kind == "pull" else f"commit@{ref[:12]}"
+                changes.add((repo.lower(), key))
     return repos, changes
 
 
